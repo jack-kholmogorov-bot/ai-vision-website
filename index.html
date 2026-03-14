@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Vision — Intelligence That Sees</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor-glow"></div>
+    
+    <!-- Film Grain Overlay -->
+    <div class="grain-overlay"></div>
+
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="nav-logo">
+            <span class="nav-logo-icon">◈</span>
+            <span class="nav-logo-text">AI Vision</span>
+        </div>
+        <div class="nav-links">
+            <a href="#solutions">Решения</a>
+            <a href="#about">О нас</a>
+            <a href="#contact" class="nav-cta">Связаться</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-slides">
+            <!-- Slide 1 -->
+            <div class="hero-slide active" data-slide="0">
+                <div class="hero-bg">
+                    <div class="hero-gradient gradient-1"></div>
+                    <div class="hero-pattern pattern-cctv"></div>
+                </div>
+                <div class="hero-content">
+                    <div class="hero-eyebrow">Компьютерное зрение</div>
+                    <h1 class="hero-title">
+                        <span class="title-line">Разрабатываем</span>
+                        <span class="title-line title-accent">модели компьютерного</span>
+                        <span class="title-line">зрения</span>
+                    </h1>
+                    <p class="hero-subtitle">Делаем ваши CCTV камеры умнее. Распознаём объекты, анализируем поведение, предотвращаем инциденты.</p>
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <span class="stat-number">99.7%</span>
+                            <span class="stat-label">точность детекции</span>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat">
+                            <span class="stat-number">&lt;50ms</span>
+                            <span class="stat-label">время отклика</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="hero-slide" data-slide="1">
+                <div class="hero-bg">
+                    <div class="hero-gradient gradient-2"></div>
+                    <div class="hero-pattern pattern-ml"></div>
+                </div>
+                <div class="hero-content">
+                    <div class="hero-eyebrow">Машинное обучение</div>
+                    <h1 class="hero-title">
+                        <span class="title-line">Создаём</span>
+                        <span class="title-line title-accent">ML-модели</span>
+                        <span class="title-line">под задачи бизнеса</span>
+                    </h1>
+                    <p class="hero-subtitle">От предиктивной аналитики до автоматизации процессов. Каждая модель обучена под ваши данные.</p>
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <span class="stat-number">200+</span>
+                            <span class="stat-label">внедрённых моделей</span>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat">
+                            <span class="stat-number">40%</span>
+                            <span class="stat-label">средний рост ROI</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="hero-slide" data-slide="2">
+                <div class="hero-bg">
+                    <div class="hero-gradient gradient-3"></div>
+                    <div class="hero-pattern pattern-ai"></div>
+                </div>
+                <div class="hero-content">
+                    <div class="hero-eyebrow">ИИ-ассистенты</div>
+                    <h1 class="hero-title">
+                        <span class="title-line">Внедряем</span>
+                        <span class="title-line title-accent">ИИ-ассистентов</span>
+                        <span class="title-line">локально</span>
+                    </h1>
+                    <p class="hero-subtitle">В контур предприятия, способны действовать. Без облака, без утечек данных, полная автономность.</p>
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <span class="stat-number">0</span>
+                            <span class="stat-label">данных уходит наружу</span>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat">
+                            <span class="stat-number">24/7</span>
+                            <span class="stat-label">работа без простоя</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Progress Bars -->
+        <div class="hero-progress">
+            <button class="progress-bar active" data-slide="0">
+                <div class="progress-fill"></div>
+                <span class="progress-label">Зрение</span>
+            </button>
+            <button class="progress-bar" data-slide="1">
+                <div class="progress-fill"></div>
+                <span class="progress-label">ML-модели</span>
+            </button>
+            <button class="progress-bar" data-slide="2">
+                <div class="progress-fill"></div>
+                <span class="progress-label">Ассистенты</span>
+            </button>
+        </div>
+
+        <!-- Decorative Elements -->
+        <div class="hero-deco deco-1">◈</div>
+        <div class="hero-deco deco-2">◉</div>
+        <div class="hero-deco deco-3">◆</div>
+    </section>
+
+    <!-- Solutions Section -->
+    <section class="solutions" id="solutions">
+        <div class="section-header">
+            <span class="section-number">01</span>
+            <h2 class="section-title">Наши технологии<br><em>в действии</em></h2>
+        </div>
+
+        <div class="solutions-grid">
+            <!-- Solution 1: Object Detection -->
+            <div class="solution-card">
+                <div class="solution-visual">
+                    <div class="video-placeholder detection-demo">
+                        <div class="detection-scene">
+                            <div class="detection-object" style="--delay:0s; --x:20%; --y:30%;">
+                                <div class="bbox">
+                                    <span class="bbox-label">person: 98%</span>
+                                </div>
+                            </div>
+                            <div class="detection-object" style="--delay:0.5s; --x:60%; --y:45%;">
+                                <div class="bbox">
+                                    <span class="bbox-label">car: 94%</span>
+                                </div>
+                            </div>
+                            <div class="detection-object" style="--delay:1s; --x:35%; --y:70%;">
+                                <div class="bbox">
+                                    <span class="bbox-label">bag: 87%</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="scan-line"></div>
+                        <div class="video-overlay">
+                            <span class="video-badge">● LIVE DETECTION</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="solution-content">
+                    <span class="solution-tag">Real-time</span>
+                    <h3 class="solution-title">Детекция объектов</h3>
+                    <p class="solution-desc">Мгновенное распознавание и классификация объектов в видеопотоке. Отслеживание перемещений, подсчёт посетителей, контроль зон.</p>
+                    <ul class="solution-features">
+                        <li>YOLO, SSD, EfficientDet архитектуры</li>
+                        <li>Обработка 4K@60fps на edge-устройствах</li>
+                        <li>Кастомные классы под ваши задачи</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Solution 2: ML Models -->
+            <div class="solution-card solution-reversed">
+                <div class="solution-visual">
+                    <div class="video-placeholder neural-demo">
+                        <div class="neural-network">
+                            <div class="neural-layer layer-input">
+                                <div class="neuron"></div>
+                                <div class="neuron"></div>
+                                <div class="neuron"></div>
+                                <div class="neuron"></div>
+                            </div>
+                            <div class="neural-layer layer-hidden">
+                                <div class="neuron"></div>
+                                <div class="neuron"></div>
+                                <div class="neuron"></div>
+                                <div class="neuron"></div>
+                                <div class="neuron"></div>
+                            </div>
+                            <div class="neural-layer layer-hidden">
+                                <div class="neuron"></div>
+                                <div class="neuron"></div>
+                                <div class="neuron"></div>
+                                <div class="neuron"></div>
+                            </div>
+                            <div class="neural-layer layer-output">
+                                <div class="neuron"></div>
+                                <div class="neuron"></div>
+                            </div>
+                            <svg class="neural-connections" viewBox="0 0 400 300">
+                                <defs>
+                                    <linearGradient id="pulse-gradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                                        <stop offset="0%" style="stop-color:var(--gold);stop-opacity:0" />
+                                        <stop offset="50%" style="stop-color:var(--gold);stop-opacity:1" />
+                                        <stop offset="100%" style="stop-color:var(--gold);stop-opacity:0" />
+                                    </linearGradient>
+                                </defs>
+                            </svg>
+                        </div>
+                        <div class="video-overlay">
+                            <span class="video-badge">◈ TRAINING</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="solution-content">
+                    <span class="solution-tag">Custom Models</span>
+                    <h3 class="solution-title">ML-модели</h3>
+                    <p class="solution-desc">Индивидуальные модели машинного обучения, обученные на ваших данных. От классификации до прогнозирования.</p>
+                    <ul class="solution-features">
+                        <li>Анализ временных рядов и трендов</li>
+                        <li>Автоматическая оптимизация гиперпараметров</li>
+                        <li>Explainable AI для прозрачности решений</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Solution 3: AI Assistant -->
+            <div class="solution-card">
+                <div class="solution-visual">
+                    <div class="video-placeholder assistant-demo">
+                        <div class="assistant-avatar">
+                            <div class="avatar-core"></div>
+                            <div class="avatar-ring ring-1"></div>
+                            <div class="avatar-ring ring-2"></div>
+                            <div class="avatar-ring ring-3"></div>
+                            <div class="avatar-particles">
+                                <span></span><span></span><span></span>
+                                <span></span><span></span><span></span>
+                            </div>
+                        </div>
+                        <div class="assistant-chat">
+                            <div class="chat-bubble bot">
+                                <span>Готова помочь. Какой отчёт сформировать?</span>
+                            </div>
+                            <div class="chat-bubble user">
+                                <span>Анализ за неделю</span>
+                            </div>
+                            <div class="chat-bubble bot typing">
+                                <span class="typing-dots">...</span>
+                            </div>
+                        </div>
+                        <div class="video-overlay">
+                            <span class="video-badge">● ONLINE</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="solution-content">
+                    <span class="solution-tag">On-Premise</span>
+                    <h3 class="solution-title">ИИ-ассистент</h3>
+                    <p class="solution-desc">Интеллектуальный помощник, работающий полностью в вашей инфраструктуре. Понимает контекст, выполняет задачи, интегрируется с системами.</p>
+                    <ul class="solution-features">
+                        <li>Локальное развёртывание LLM</li>
+                        <li>Интеграция с корпоративными системами</li>
+                        <li>Голосовое управление и синтез речи</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="footer-bg-text">AI VISION</div>
+        
+        <div class="footer-content">
+            <div class="footer-ascii footer-ascii-left">
+                <pre>
+    ╱|、
+  (˚ˎ 。7  
+   |、˜〵          
+   じしˍ,)ノ
+                </pre>
+            </div>
+
+            <div class="footer-center">
+                <div class="footer-tagline">
+                    <span class="tagline-accent">Интеллект,</span> который видит
+                </div>
+                <p class="footer-desc">Свяжитесь с нами, чтобы обсудить ваш проект. Первая консультация бесплатно.</p>
+                
+                <form class="subscribe-form" id="subscribeForm">
+                    <div class="form-group">
+                        <input type="text" placeholder="Ваше имя" required>
+                        <div class="input-line"></div>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Email" required>
+                        <div class="input-line"></div>
+                    </div>
+                    <button type="submit" class="submit-btn">
+                        <span>Отправить</span>
+                        <span class="btn-arrow">→</span>
+                    </button>
+                </form>
+
+                <div class="footer-links">
+                    <a href="mailto:hello@aivision.ai">hello@aivision.ai</a>
+                    <span class="links-divider">◈</span>
+                    <a href="tel:+74951234567">+7 (495) 123-45-67</a>
+                    <span class="links-divider">◈</span>
+                    <a href="#">Telegram</a>
+                </div>
+            </div>
+
+            <div class="footer-ascii footer-ascii-right">
+                <pre>
+        ╱|、
+      (˚ˎ 。7  
+       |、˜〵          
+       じしˍ,)ノ
+                </pre>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <span>© 2024 AI Vision</span>
+            <span class="footer-made">Сделано с ◈ в Москве</span>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
